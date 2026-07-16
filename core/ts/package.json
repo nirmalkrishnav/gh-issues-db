@@ -1,0 +1,75 @@
+{
+  "name": "gh-db",
+  "version": "0.1.0",
+  "description": "Use GitHub Issues as a lightweight static database - perfect for SSG, SSR, and CRM use cases",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build",
+    "example": "node examples/cli/index.mjs",
+    "example:read": "node examples/cli/index.mjs --issue 1"
+  },
+  "keywords": [
+    "github",
+    "issues",
+    "database",
+    "crud",
+    "static-db",
+    "ssg",
+    "ssr",
+    "nextjs",
+    "astro",
+    "sveltekit",
+    "cms",
+    "content"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/gh-db"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/gh-db/issues"
+  },
+  "homepage": "https://github.com/yourusername/gh-db#readme",
+  "dependencies": {
+    "@octokit/plugin-retry": "^7.1.0",
+    "@octokit/plugin-throttling": "^9.3.0",
+    "@octokit/rest": "^21.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "sideEffects": false
+}

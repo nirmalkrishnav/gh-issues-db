@@ -1,0 +1,14 @@
+{
+  "number": 1,
+  "title": "Feature: dark mode",
+  "state": "open",
+  "body": "Add theme toggle",
+  "labels": [
+    "enhancement",
+    "ui"
+  ],
+  "url": "https://github.com/nirmalkrishnav/gh-issues-db/issues/1",
+  "createdAt": "2026-07-14T04:35:05.000Z",
+  "updatedAt": "2026-07-14T04:35:05.000Z",
+  "fetchedAt": "2026-07-16T08:00:34.994Z"
+}

@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, sans-serif;
+  line-height: 1.6;
+  color: #24292f;
+  background: #f6f8fa;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #57606a;
+}
+
+.issue {
+  background: white;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.issue-header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #d0d7de;
+  background: #f6f8fa;
+}
+
+.issue-header h2 {
+  font-size: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.state {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.state.open {
+  background: #2da44e;
+  color: white;
+}
+
+.state.closed {
+  background: #8250df;
+  color: white;
+}
+
+.meta {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #d0d7de;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.meta a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+.meta a:hover {
+  text-decoration: underline;
+}
+
+.label {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  margin: 0 0.25rem;
+  background: #ddf4ff;
+  color: #0969da;
+  border-radius: 2rem;
+  font-size: 0.75rem;
+}
+
+.none {
+  color: #57606a;
+  font-style: italic;
+}
+
+.body {
+  padding: 1.5rem;
+}
+
+.body h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: #57606a;
+}
+
+.body pre {
+  background: #f6f8fa;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  font-size: 0.875rem;
+}
+
+footer {
+  margin-top: 2rem;
+  text-align: center;
+  color: #57606a;
+  font-size: 0.875rem;
+}
+
+footer a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer time {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.error {
+  color: #cf222e;
+}
+
+.error code {
+  background: #ffebe9;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}

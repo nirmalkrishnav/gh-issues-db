@@ -1,0 +1,19 @@
+{
+  "name": "gh-db-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GitHub Issues as a lightweight static database - monorepo",
+  "workspaces": [
+    "core/ts"
+  ],
+  "scripts": {
+    "build": "npm run build -w core/ts",
+    "test": "npm run test -w core/ts",
+    "typecheck": "npm run typecheck -w core/ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/gh-db"
+  },
+  "license": "MIT"
+}
